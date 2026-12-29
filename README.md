@@ -6,7 +6,8 @@
   <a href="template/IEEE-Paper-Starter.zip?raw=true"><b>Download the paper starter</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="guide/README.md"><b>Read the guide</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="example/README.md"><b>See an example</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="toolkit/README.md"><b>Toolkit</b></a>
+  <a href="toolkit/README.md"><b>Toolkit</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="slides/README.md"><b>Slides</b></a>
 </p>
 
 You have an idea, or some results, and a blank page. This guide takes you from there to a finished paper in Overleaf. **You do not need to know LaTeX, and you do not need to install anything.**
@@ -63,6 +64,7 @@ Start with what you already know. Finish with what depends on everything else. [
 | [`template`](template/README.md) | The paper starter, ready for Overleaf |
 | [`example`](example/README.md) | A complete two-page paper, with its LaTeX and its code |
 | [`toolkit`](toolkit/README.md) | One-page plan, sentence starters, LaTeX on one page, three-week plan and checklist |
+| [`slides`](slides/README.md) | The slides of the course, with notes and links to the guide |
 
 > [!IMPORTANT]
 > The starter follows the IEEE conference format. Before you submit, confirm the template, the page limit and the rules on the page of your conference or journal.
