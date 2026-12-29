@@ -1,0 +1,15 @@
+experiment,ebn0_db,ber_theory,rule,target,relative_rms_error_percent,mean_bits
+rules,0,7.8650e-02,fixed_bits,100000,1.07,100000
+rules,0,7.8650e-02,fixed_errors,100,9.87,1271
+rules,2,3.7506e-02,fixed_bits,100000,1.61,100000
+rules,2,3.7506e-02,fixed_errors,100,10.06,2663
+rules,4,1.2501e-02,fixed_bits,100000,2.83,100000
+rules,4,1.2501e-02,fixed_errors,100,10.44,7992
+rules,6,2.3883e-03,fixed_bits,100000,6.41,100000
+rules,6,2.3883e-03,fixed_errors,100,10.18,41907
+rules,8,1.9091e-04,fixed_bits,100000,23.34,100000
+rules,8,1.9091e-04,fixed_errors,100,10.39,522428
+sweep,6,2.3883e-03,fixed_errors,10,41.15,4183
+sweep,6,2.3883e-03,fixed_errors,30,20.11,12527
+sweep,6,2.3883e-03,fixed_errors,100,10.36,41783
+sweep,6,2.3883e-03,fixed_errors,300,5.84,125564
