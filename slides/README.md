@@ -28,13 +28,8 @@ A slide is short, so some points need one more sentence.
 |---|---|
 | 14 | The numbers come from one computer science conference. They are increases in *odds*, which are not the same as probabilities. |
 | 17 | The names of the Overleaf menus may change. See the [current steps](../guide/02-overleaf.md#21-your-first-pdf). |
-| 24 | Add `\usepackage{acronym}` before `\begin{document}`. Without it, the acronym commands give an error. |
 | 27 | For a caption and a number, put the `tabular` inside a `table`. See the [complete code](../guide/04-figures-tables-equations.md#43-build-a-table). |
 | 30 | In IEEE papers, write `Fig.~\ref{...}` in place of "Figure". |
 | 38 | "Raw data" here means results without interpretation. Show processed data, not the original files. |
 | 42 | Use the past for what you did. Models and equations can stay in the present. |
-| 43 | The 30 to 40% is only an idea of how important the results are. It is not a rule. Many IEEE papers join results and discussion. |
-| 50 | Many IEEE conferences accept complete papers of about six pages, not only preliminary results. |
-| 51 | The impact factor counts citations. It does not prove that the review is rigorous. |
 | 53 to 54 | These are the values for 2024. They change every year, so check [SCImago](https://www.scimagojr.com). |
-| 55 | For 2025 to 2028, CAPES evaluates the article and not the journal. See [the details](../guide/05-references-and-venue.md#57-check-the-venue-before-you-trust-it). |
