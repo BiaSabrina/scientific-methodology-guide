@@ -1,0 +1,204 @@
+1
+00:00:00,700 --> 00:00:04,484
+A paper and a dissertation are the same thing in two sizes.
+
+2
+00:00:04,804 --> 00:00:08,424
+Both ask one question, and both show the path to one answer.
+
+3
+00:00:08,744 --> 00:00:10,790
+In a few minutes, you will see that path.
+
+4
+00:00:12,400 --> 00:00:15,174
+Do not start with the title. Start with a topic.
+
+5
+00:00:15,494 --> 00:00:18,197
+Read what others did, and look for what is missing.
+
+6
+00:00:18,517 --> 00:00:20,330
+That missing piece is called the gap.
+
+7
+00:00:20,650 --> 00:00:24,847
+To find it, complete this sentence: many people have studied this. However...
+
+8
+00:00:25,167 --> 00:00:30,011
+Then turn the gap into a question. A good one says what to compare and what to measure.
+
+9
+00:00:31,633 --> 00:00:34,193
+Before you write, decide what will prove your answer.
+
+10
+00:00:34,513 --> 00:00:40,741
+Here is a real example. We simulate a radio link, and we want to know how often a bit arrives wrong.
+
+11
+00:00:41,061 --> 00:00:45,952
+How long should the simulation be? One rule always sends one hundred thousand bits.
+
+12
+00:00:46,272 --> 00:00:49,065
+The other rule stops after one hundred wrong bits.
+
+13
+00:00:49,385 --> 00:00:51,549
+To compare them, one figure is enough.
+
+14
+00:00:53,167 --> 00:00:55,110
+When you show a figure, make four moves.
+
+15
+00:00:55,429 --> 00:00:57,737
+Point. This figure compares the two rules.
+
+16
+00:00:58,057 --> 00:01:07,315
+Read. With fixed bits, the estimate is off by about one percent at first, and by twenty-three percent at the end. With the other rule, it stays near ten.
+
+17
+00:01:07,635 --> 00:01:14,183
+Explain. At the end, wrong bits are rare. One hundred thousand bits contain only about nineteen of them.
+
+18
+00:01:14,503 --> 00:01:19,612
+Connect. So the second rule answers our question: every point has a similar precision.
+
+19
+00:01:21,233 --> 00:01:25,323
+Now you have something to write about. A paper answers four questions.
+
+20
+00:01:25,643 --> 00:01:28,466
+The introduction says why. The method says how.
+
+21
+00:01:28,786 --> 00:01:32,260
+The results say what you found. The discussion says: so what?
+
+22
+00:01:32,580 --> 00:01:34,310
+This structure is called IMRAD.
+
+23
+00:01:34,630 --> 00:01:39,964
+It starts wide, with the world. It gets narrow, in your work. And it opens again at the end.
+
+24
+00:01:41,567 --> 00:01:44,998
+A dissertation answers the same questions, with more room.
+
+25
+00:01:45,319 --> 00:01:48,454
+It adds a chapter that teaches what the reader must know.
+
+26
+00:01:48,774 --> 00:01:51,229
+It also explains why you made each choice.
+
+27
+00:01:51,549 --> 00:01:53,705
+And the last chapter answers the first one.
+
+28
+00:01:55,333 --> 00:01:57,406
+But do not write in the order that we read.
+
+29
+00:01:57,726 --> 00:02:00,762
+Start with the method, because you already know what you did.
+
+30
+00:02:01,082 --> 00:02:04,279
+Then write the results, the discussion and the conclusion.
+
+31
+00:02:04,599 --> 00:02:08,308
+The introduction comes after that, and the abstract is the last one.
+
+32
+00:02:08,628 --> 00:02:11,651
+The abstract tells the whole story, including the ending.
+
+33
+00:02:13,267 --> 00:02:17,587
+You write all this in Overleaf. It is a website, so there is nothing to install.
+
+34
+00:02:17,907 --> 00:02:20,644
+Write, click Recompile, and look at the paper.
+
+35
+00:02:20,964 --> 00:02:23,749
+Give each figure a label, and never type its number.
+
+36
+00:02:24,069 --> 00:02:27,288
+When a new figure enters, the numbers change by themselves.
+
+37
+00:02:28,900 --> 00:02:32,580
+Your references are your witnesses, so open every one of them.
+
+38
+00:02:32,900 --> 00:02:37,988
+Cite the ideas, numbers and figures that are not yours, and write with your own words.
+
+39
+00:02:38,308 --> 00:02:42,891
+Be careful with AI tools. They can invent references that look real.
+
+40
+00:02:43,211 --> 00:02:45,186
+If you did not find it, do not cite it.
+
+41
+00:02:46,800 --> 00:02:49,077
+At the end, other people test your answer.
+
+42
+00:02:49,397 --> 00:02:53,252
+A paper goes to reviewers, and you answer their comments one by one.
+
+43
+00:02:53,572 --> 00:02:56,477
+A dissertation goes to a committee, and you defend it.
+
+44
+00:02:56,797 --> 00:03:01,778
+At Inatel, the doctorate also has a qualification exam before the defense.
+
+45
+00:03:02,098 --> 00:03:05,246
+In both cases, be honest about the limits of your work.
+
+46
+00:03:06,867 --> 00:03:09,498
+Your papers can become part of your dissertation.
+
+47
+00:03:09,818 --> 00:03:11,374
+But do not staple them together.
+
+48
+00:03:11,694 --> 00:03:17,620
+Use one question, one background and one notation. Then build a bridge between the chapters.
+
+49
+00:03:19,233 --> 00:03:22,737
+So remember the path: gap, question, evidence, answer.
+
+50
+00:03:23,057 --> 00:03:26,950
+Each guide has a template for Overleaf, an example and a checklist.
+
+51
+00:03:27,270 --> 00:03:30,062
+Open the one you need, and write your question today.
+

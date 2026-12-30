@@ -12,6 +12,14 @@
 
 You have an idea, or some results, and a blank page. This guide takes you from there to a finished paper in Overleaf. **You do not need to know LaTeX, and you do not need to install anything.**
 
+## See the idea first
+
+<p align="center">
+  <a href="video/one-question-one-answer.mp4"><img src="video/poster.jpg" alt="Watch the video: One question, one answer" width="80%"></a>
+</p>
+
+Three and a half minutes, from the question to the answer. [Topics and transcript](video/README.md).
+
 ## Your first PDF, in a few minutes
 
 <p align="center">
@@ -66,6 +74,7 @@ Start with what you already know. Finish with what depends on everything else. [
 | [`example`](example/README.md) | A complete two-page paper, with its LaTeX and its code |
 | [`toolkit`](toolkit/README.md) | One-page plan, sentence starters, LaTeX on one page, three-week plan and checklist |
 | [`slides`](slides/README.md) | The slides of the course, with notes and links to the guide |
+| [`video`](video/README.md) | The main ideas in three and a half minutes, with transcript |
 
 > [!IMPORTANT]
 > The starter follows the IEEE conference format. Before you submit, confirm the template, the page limit and the rules on the page of your conference or journal.
