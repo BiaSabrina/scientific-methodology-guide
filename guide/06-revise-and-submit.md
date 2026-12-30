@@ -72,6 +72,9 @@ Remove the color in the final version.
 - At a conference, at least one author usually has to register and present.
 - Before you put the PDF on your page, check which version the publisher allows.
 
+> [!TIP]
+> Your paper can become part of your dissertation. See [how to reuse it](https://github.com/BiaSabrina/inatel-dissertation-guide/blob/main/guide/05-reusing-papers.md).
+
 ## 6.6 Present your work
 
 1. **Tell the story:** problem, idea, result, and why it matters.

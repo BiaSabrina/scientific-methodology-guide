@@ -46,6 +46,7 @@ Now replace the text between [brackets] with yours. The guide tells you what to 
 | need to insert a figure or a table | [Code to copy](guide/04-figures-tables-equations.md) |
 | do not know where to publish | [Check the venue](guide/05-references-and-venue.md#57-check-the-venue-before-you-trust-it) |
 | received comments from reviewers | [Answer the reviewers](guide/06-revise-and-submit.md#64-answer-the-reviewers) |
+| are writing a dissertation | [Dissertation guide](https://github.com/BiaSabrina/inatel-dissertation-guide) |
 | submit tomorrow | [Final checklist](toolkit/checklist.md) |
 
 ## Do not start with the introduction
@@ -69,7 +70,13 @@ Start with what you already know. Finish with what depends on everything else. [
 > [!IMPORTANT]
 > The starter follows the IEEE conference format. Before you submit, confirm the template, the page limit and the rules on the page of your conference or journal.
 
-Writing a dissertation too? See the [Inatel dissertation guide](https://github.com/BiaSabrina/inatel-dissertation-guide).
+## The other guide
+
+<p align="center">
+  <a href="https://github.com/BiaSabrina/inatel-dissertation-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/other-guide.svg"><img src="assets/light/other-guide.svg" alt="Writing a dissertation too? Open the dissertation guide" width="100%"></picture></a>
+</p>
+
+The [dissertation guide](https://github.com/BiaSabrina/inatel-dissertation-guide) has the Inatel template for Overleaf, the six steps and the path to the defense. Already have papers? See [how to reuse them](https://github.com/BiaSabrina/inatel-dissertation-guide/blob/main/guide/05-reusing-papers.md).
 
 ---
 
