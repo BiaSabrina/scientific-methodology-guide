@@ -14,11 +14,9 @@ You have an idea, or some results, and a blank page. This guide takes you from t
 
 ## See the idea first
 
-<p align="center">
-  <a href="video/one-question-one-answer.mp4?raw=true"><img src="video/poster.jpg" alt="Download the video: One question, one answer" width="80%"></a>
-</p>
+https://github.com/user-attachments/assets/05224081-040a-43b1-a98a-977a7bf8e65e
 
-Three and a half minutes, from the question to the answer. Click the picture to download the video (7 MB). [Topics and transcript](video/README.md).
+Three and a half minutes, from the question to the answer. Turn on the sound in the player. [Topics and transcript](video/README.md).
 
 ## Your first PDF, in a few minutes
 

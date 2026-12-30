@@ -2,9 +2,7 @@
 
 <sub>[Home](../README.md) / Video</sub>
 
-<p align="center">
-  <a href="one-question-one-answer.mp4?raw=true"><img src="poster.jpg" alt="Download the video: One question, one answer" width="100%"></a>
-</p>
+https://github.com/user-attachments/assets/05224081-040a-43b1-a98a-977a7bf8e65e
 
 **The main ideas of the two guides, in three and a half minutes.** How a paper and a dissertation go from a question to an answer. In English, with captions on the screen.
 
