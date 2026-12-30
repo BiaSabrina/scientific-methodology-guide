@@ -15,10 +15,10 @@ You have an idea, or some results, and a blank page. This guide takes you from t
 ## See the idea first
 
 <p align="center">
-  <a href="video/one-question-one-answer.mp4"><img src="video/poster.jpg" alt="Watch the video: One question, one answer" width="80%"></a>
+  <a href="video/one-question-one-answer.mp4?raw=true"><img src="video/poster.jpg" alt="Download the video: One question, one answer" width="80%"></a>
 </p>
 
-Three and a half minutes, from the question to the answer. [Topics and transcript](video/README.md).
+Three and a half minutes, from the question to the answer. Click the picture to download the video (7 MB). [Topics and transcript](video/README.md).
 
 ## Your first PDF, in a few minutes
 

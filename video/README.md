@@ -3,12 +3,12 @@
 <sub>[Home](../README.md) / Video</sub>
 
 <p align="center">
-  <a href="one-question-one-answer.mp4"><img src="poster.jpg" alt="Watch the video: One question, one answer" width="100%"></a>
+  <a href="one-question-one-answer.mp4?raw=true"><img src="poster.jpg" alt="Download the video: One question, one answer" width="100%"></a>
 </p>
 
 **The main ideas of the two guides, in three and a half minutes.** How a paper and a dissertation go from a question to an answer. In English, with captions on the screen.
 
-[Watch](one-question-one-answer.mp4) &nbsp;&nbsp;·&nbsp;&nbsp; [Download](one-question-one-answer.mp4?raw=true) &nbsp;&nbsp;·&nbsp;&nbsp; [Subtitles (.srt)](one-question-one-answer.srt)
+[Download the video, 7 MB](one-question-one-answer.mp4?raw=true) &nbsp;&nbsp;·&nbsp;&nbsp; [Subtitles (.srt)](one-question-one-answer.srt)
 
 ## In the video
 
